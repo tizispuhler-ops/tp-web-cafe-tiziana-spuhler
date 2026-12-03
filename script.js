@@ -119,3 +119,7 @@ function cerrarCarrito() {
 
 }
 
+function finalizarCompra() {
+    alert ("Gracias por tu compra!");
+    cerrarCarrito();
+}
